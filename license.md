@@ -24,7 +24,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/LkzPQRTIhtWS5krSF">
+  <a href="https://share.google/zVzh2m7pOpyiqlHRR">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=263238&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
@@ -204,7 +204,7 @@ Color matched text.
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/LkzPQRTIhtWS5krSF">
+  <a href="https://share.google/zVzh2m7pOpyiqlHRR">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=263238&color=4DB6AC" alt="Start the Guide" />
   </a>
 </div>
@@ -325,7 +325,7 @@ Yes — starts from setup.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/LkzPQRTIhtWS5krSF">
+  <a href="https://share.google/zVzh2m7pOpyiqlHRR">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-00695C?style=for-the-badge&logo=google&labelColor=263238&color=4DB6AC" alt="Open the Guide" />
   </a>
 </div>
